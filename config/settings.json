@@ -1,0 +1,12 @@
+{
+  "llm": {
+    "base_url": "http://localhost:1234/v1",
+    "model": "auto",
+    "temperature": 0.2,
+    "timeout_seconds": 300
+  },
+  "agent": {
+    "name": "Local Weather Agent",
+    "instructions": "agents/weather-agent.md"
+  }
+}

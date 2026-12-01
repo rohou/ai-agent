@@ -1,0 +1,10 @@
+{
+  "client_id": "your-oauth-client-id",
+  "client_secret": "replace-with-your-oauth-client-secret",
+  "account_id": "your-account-id",
+  "company_id": "your-company-id",
+  "app_id": "your-client-app-identifier",
+  "app_version": "1.0",
+  "cluster": "de.fsm.cloud.sap",
+  "api_base_url": ""
+}
